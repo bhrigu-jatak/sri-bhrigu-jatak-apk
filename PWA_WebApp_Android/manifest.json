@@ -1,0 +1,24 @@
+{
+  "name": "শ্রী ভৃগু জাতক — Android v9.5 Royal",
+  "short_name": "শ্রী ভৃগু জাতক",
+  "description": "সম্পূর্ণ অফলাইন বৈদিক জ্যোতিষ (v9.5 Royal): গণেশ কভার পেজ, 67টি মেনু, 16টি থিম, 37টি ভাষা, 12টি কোষ্ঠী শৈলী, 6.25mm A4 বর্ডার ও বিবাহ গুণ মিলন",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#130b24",
+  "theme_color": "#2d0914",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
